@@ -1,0 +1,6 @@
+{
+    "apps": [{
+        "name": "visithcmc-api",
+        "script": "NO_LOGIN=1 ./server serve --http=0.0.0.0:8104"
+    }]
+}

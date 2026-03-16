@@ -1,0 +1,16 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="map-pin-2 1" clip-path="url(#clip0_997_108107)">
+<g id="Group">
+<path id="Vector" d="M20 30.8337L15 28.3337L5 33.3337V11.667L15 6.66699L25 11.667L35 6.66699V18.3337" stroke="#E3001B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_2" d="M15 6.66699V28.3337" stroke="#E3001B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M25 11.667V20.0003" stroke="#E3001B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_4" d="M35.1991 33.5351C35.8985 32.8359 36.3748 31.945 36.5679 30.975C36.7609 30.0051 36.662 28.9997 36.2836 28.086C35.9052 27.1722 35.2644 26.3913 34.4421 25.8418C33.6198 25.2923 32.653 24.999 31.6641 24.999C30.6751 24.999 29.7083 25.2923 28.8861 25.8418C28.0638 26.3913 27.4229 27.1722 27.0445 28.086C26.6661 28.9997 26.5672 30.0051 26.7602 30.975C26.9533 31.945 27.4297 32.8359 28.1291 33.5351C28.8257 34.2334 30.0041 35.2768 31.6641 36.6668C33.4157 35.1834 34.5957 34.1401 35.1991 33.5351Z" stroke="#E3001B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_5" d="M31.6641 30V30.0167" stroke="#E3001B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_997_108107">
+<rect width="40" height="40" fill="white"/>
+</clipPath>
+</defs>
+</svg>

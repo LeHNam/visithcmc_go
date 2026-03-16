@@ -1,0 +1,39 @@
+/// <reference path="../pb_data/types.d.ts" />
+migrate((db) => {
+  const dao = new Dao(db)
+  const collection = dao.findCollectionByNameOrId("xiveo85hvn440zw")
+
+  collection.options = {
+    "customFilters": [],
+    "editableFields": null,
+    "hiddenFields": [],
+    "prefix": "",
+    "tableDisplayFields": [],
+    "useCaptcha": false,
+    "useLocale": false,
+    "useRelationTab": false,
+    "useViewMode": false
+  }
+
+  return dao.saveCollection(collection)
+}, (db) => {
+  const dao = new Dao(db)
+  const collection = dao.findCollectionByNameOrId("xiveo85hvn440zw")
+
+  collection.options = {
+    "customFilters": {
+      "filter": "",
+      "name": ""
+    },
+    "editableFields": null,
+    "hiddenFields": [],
+    "prefix": "",
+    "tableDisplayFields": [],
+    "useCaptcha": false,
+    "useLocale": false,
+    "useRelationTab": false,
+    "useViewMode": false
+  }
+
+  return dao.saveCollection(collection)
+})

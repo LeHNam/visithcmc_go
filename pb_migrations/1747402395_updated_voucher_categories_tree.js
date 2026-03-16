@@ -1,0 +1,44 @@
+/// <reference path="../pb_data/types.d.ts" />
+migrate((db) => {
+  const dao = new Dao(db)
+  const collection = dao.findCollectionByNameOrId("b2xu08hsk2y3qyw")
+
+  collection.options = {
+    "customFilters": [],
+    "editableFields": null,
+    "hiddenFields": [
+      "order"
+    ],
+    "hook": {
+      "enabled": false,
+      "url": ""
+    },
+    "prefix": "",
+    "tableDisplayFields": [],
+    "useCaptcha": false,
+    "useLocale": false,
+    "useRelationTab": false,
+    "useViewMode": false
+  }
+
+  return dao.saveCollection(collection)
+}, (db) => {
+  const dao = new Dao(db)
+  const collection = dao.findCollectionByNameOrId("b2xu08hsk2y3qyw")
+
+  collection.options = {
+    "customFilters": [],
+    "editableFields": null,
+    "hiddenFields": [
+      "order"
+    ],
+    "prefix": "",
+    "tableDisplayFields": [],
+    "useCaptcha": false,
+    "useLocale": false,
+    "useRelationTab": false,
+    "useViewMode": false
+  }
+
+  return dao.saveCollection(collection)
+})
